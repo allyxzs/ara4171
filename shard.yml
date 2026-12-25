@@ -1,0 +1,10 @@
+name: ara4171
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Traveling with Your Pet Organizer — Organizer for traveling with your pet with records, documents and shared responsibilities (ARA 4171, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4171:
+    main: src/main.cr
